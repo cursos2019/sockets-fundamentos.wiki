@@ -1,1 +1,1 @@
-Welcome to the sockets-fundamentos wiki! Antonio José Fernández Rodríguez
+Welcome to the sockets-fundamentos wiki! Antonio José Fernández
